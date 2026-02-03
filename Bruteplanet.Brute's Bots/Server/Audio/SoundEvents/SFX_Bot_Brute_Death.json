@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Critical_Error.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MinVolume": -1
+      },
+      "Volume": 8
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": 10,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Bot_Brute",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,42 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Intelligent",
+  "Modify": {
+    "MaxHealth": 250,
+    "ViewSector": 150,
+    "DropList": "Drop_Bot_Brute",
+    "Appearance": "Bot_Brute",
+    "Weapons": [],
+    "OffHand": [],
+    "MaxSpeed": 10,
+    "ViewRange": 10,
+    "WakingIdleBehaviorComponent": "Component_Instruction_Stationary_Idle",
+    "Attack": "Root_NPC_Bot_Brute_Attack",
+    "AttackDistance": 5,
+    "BlockProbability": 0,
+    "DesiredAttackDistanceRange": [
+      2,
+      3
+    ],
+    "CombatAttackPostDelay": [
+      1,
+      1.3
+    ],
+    "CombatBackOffAfterAttack": false,
+    "CombatRelativeTurnSpeed": 0.25,
+    "LeashDistance": 50,
+    "HardLeashDistance": 100,
+    "AttitudeGroup": "Golem",
+    "IsMemory": true,
+    "MemoriesCategory": "Elemental",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Bot_Brute.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

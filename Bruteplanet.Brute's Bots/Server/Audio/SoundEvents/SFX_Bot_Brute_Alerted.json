@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Target_Spotted.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MinVolume": -1,
+        "MaxPitch": 2
+      },
+      "Volume": 8
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": 10,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Bot_Brute",
+  "Parent": "SFX_Attn_Moderate"
+}

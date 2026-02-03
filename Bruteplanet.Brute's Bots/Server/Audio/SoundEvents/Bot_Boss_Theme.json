@@ -1,0 +1,21 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Bot_Boss_Theme.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MinVolume": 0,
+        "MaxPitch": 0
+      },
+      "Volume": -5,
+      "Looping": false
+    }
+  ],
+  "MaxInstance": 1,
+  "Volume": 3,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_NPC_Bot_Brute",
+  "Parent": "SFX_Attn_Moderate"
+}

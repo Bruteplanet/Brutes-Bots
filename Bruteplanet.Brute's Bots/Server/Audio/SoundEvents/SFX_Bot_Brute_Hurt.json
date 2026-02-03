@@ -1,0 +1,66 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Metal/Metal_Hit_01.ogg",
+        "Sounds/Blocks/Metal/Metal_Hit_02.ogg",
+        "Sounds/Blocks/Metal/Metal_Hit_03.ogg",
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": 0
+      },
+      "StartDelay": 0,
+      "Volume": -8,
+      "Probability": 100
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Error.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 2,
+        "MinVolume": -1,
+        "MaxStartOffset": 2
+      },
+      "StartDelay": -1,
+      "Volume": 8,
+      "Probability": 35
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Taunt.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 2,
+        "MinVolume": -1,
+        "MaxStartOffset": 2
+      },
+      "StartDelay": 0,
+      "Volume": 8,
+      "Probability": 25
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Taunt3.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 2,
+        "MinVolume": -1,
+        "MaxStartOffset": 2
+      },
+      "StartDelay": 0,
+      "Volume": 8,
+      "Probability": 10
+    }
+  ],
+  "Volume": 10,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet",
+  "MaxInstance": 1
+}

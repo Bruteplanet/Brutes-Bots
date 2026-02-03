@@ -1,0 +1,42 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Scanning.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MinVolume": -1
+      },
+      "Volume": 8,
+      "Probability": 20
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Error.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MinVolume": -1
+      },
+      "Volume": 8,
+      "Probability": 20
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bot_Brute/Bot_Brute_Taunt2.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MinVolume": -1
+      },
+      "Volume": 8,
+      "Probability": 10
+    }
+  ],
+  "MaxInstance": 1,
+  "Volume": 10,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Bot_Brute",
+  "Parent": "SFX_Attn_Moderate"
+}

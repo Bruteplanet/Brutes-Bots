@@ -1,0 +1,309 @@
+{
+  "Parent": "Player",
+  "Model": "NPC/Elemental/Bot_Brute/Models/Model.blockymodel",
+  "Texture": "NPC/Elemental/Bot_Brute/Models/Model_Textures/Brute.png",
+  "EyeHeight": 2,
+  "CrouchOffset": -0.35,
+  "HitBox": {
+    "Max": {
+      "X": 1,
+      "Y": 2,
+      "Z": 1
+    },
+    "Min": {
+      "X": -0.5,
+      "Y": 0,
+      "Z": -1
+    }
+  },
+  "DefaultAttachments": [
+    {}
+  ],
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Idle.blockyanim",
+          "Speed": 1,
+          "Looping": true,
+          "SoundEventId": "SFX_Bot_Brute_Idle"
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Walk.blockyanim",
+          "BlendingDuration": 0.200000002980232,
+          "Speed": 1.5,
+          "Looping": true,
+          "FootstepIntervals": [
+            35,
+            85
+          ],
+          "SoundEventId": "SFX_Metal_Land",
+          "PassiveLoopCount": 5
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Walk_Backward.blockyanim"
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Walk.blockyanim",
+          "BlendingDuration": 0.200000002980232,
+          "Speed": 2,
+          "Looping": true,
+          "FootstepIntervals": [
+            37,
+            87
+          ],
+          "SoundEventId": "SFX_Metal_Land",
+          "PassiveLoopCount": 5
+        }
+      ]
+    },
+    "Crouch": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Crouch.blockyanim",
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "CrouchWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Crouch_Walk.blockyanim",
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "CrouchWalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Crouch_Walk_Backward.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": true
+        }
+      ]
+    },
+    "Jump": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8
+        }
+      ]
+    },
+    "JumpWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8
+        }
+      ]
+    },
+    "JumpRun": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Jump_Far.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8
+        },
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Jump_Far2.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Fall.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Fall2.blockyanim",
+          "BlendingDuration": 0.4
+        }
+      ]
+    },
+    "FallFar": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Fall_Far.blockyanim",
+          "BlendingDuration": 0.4
+        }
+      ]
+    },
+    "Alerted": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Alerted.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Bot_Brute_Alerted"
+        }
+      ]
+    },
+    "FluidIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Idle.blockyanim",
+          "Speed": 0.3
+        }
+      ]
+    },
+    "FluidWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Walk.blockyanim",
+          "Speed": 0.8
+        }
+      ]
+    },
+    "FluidWalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Walk_Backward.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "FluidRun": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Default/Walk.blockyanim",
+          "Speed": 2
+        }
+      ]
+    },
+    "ClimbIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Climb/Climb_Idle.blockyanim",
+          "Speed": 0.5
+        }
+      ]
+    },
+    "ClimbUp": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Climb/Climb_Up.blockyanim"
+        }
+      ]
+    },
+    "ClimbDown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Climb/Climb_Down.blockyanim"
+        }
+      ]
+    },
+    "ClimbLeft": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Climb/Climb_Left.blockyanim"
+        }
+      ]
+    },
+    "ClimbRight": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Climb/Climb_Right.blockyanim"
+        }
+      ]
+    },
+    "Hurt": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Damage/Hurt.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Bot_Brute_Hurt"
+        },
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Damage/Hurt2.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Bot_Brute_Hurt"
+        }
+      ]
+    },
+    "Death": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Bot_Brute/Animations/Damage/Death.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Bot_Brute_Death"
+        }
+      ]
+    },
+    "Laydown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Laydown.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Golem_Earth_Laydown"
+        }
+      ]
+    },
+    "Sleep": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Sleep.blockyanim"
+        }
+      ]
+    },
+    "Wake": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Wake.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Golem_Earth_Wake"
+        }
+      ]
+    },
+    "Spawn": {
+      "Animations": [
+        {
+          "Animation": "NPC/Elemental/Golem_Crystal/Animations/Default/Spawn.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false
+        }
+      ]
+    }
+  },
+  "Icon": "Icons/ModelsGenerated/Bot_Brute.png",
+  "IconProperties": {
+    "Scale": 0.18,
+    "Rotation": [
+      0,
+      340,
+      0
+    ],
+    "Translation": [
+      -1,
+      -115
+    ]
+  },
+  "GradientSet": "Ornamented_Metal",
+  "MaxScale": 1.5,
+  "MinScale": 1.5,
+  "PhysicsValues": {
+    "InvertedGravity": false
+  }
+}
